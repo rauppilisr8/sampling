@@ -40,28 +40,36 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `Scenario-1 : Workplace attrition`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The intent of the survey is to understand what workplace factors drives high turnover among entry and lower-level employees in a company. The survey should also identify any insightful pattern from data such as specific department or managers or workplace attributes drives the attrition. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
 write your answer here...
+
+Target Population = ALL entry and lower-level employees served in the recent past and currently serving the company.
+Sampling Frame = List of employees accessible or have contact information to reach out.
+Sampling Units = List of employees contacted for survey
+observation units = List of employees responded to the survey.
+
+Overall strategy: Multistage sampling is recommended. First level of startified sampling based on department, job function with each department and second level is Random sampling of employees within each strata.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
+1. How satisfied are you in your current job, in the scale of 1 to 10.? (1 = Very dissatisfied, 10 = Very satisfied)
+2. My compensation and benefits are fairly competitive in comparison with others in the industry, in scale of 1-10? (1 = Strongly Disagree, 10 = Strongly Agree)
+3. The promotion process and recognition for good work is transparent, in scale of 1 to 10? (1 = Strongly Disagree, 10 = Strongly Agree)
+4. My manager supports my professional development and provides constructive feedback on my performance, in scale of 1 to 10? (1 = Strongly Disagree, 10 = Strongly Agree)
+5. I have necessary tools, trainings and support to perform my job function effectively , in scale of 1 to 10? (1 = Strongly Disagree, 10 = Strongly Agree)
+6. My roles and responsibilities are clear and unambiguous , in scale of 1 to 10?. (1 = Strongly Disagree, 10 = Strongly Agree)
+7. My roles and responsibilities utilize the skills matching my experience or expectations, in scale of 1 to 10? (1 = Strongly Disagree, 10 = Strongly Agree)
+8. The organisation vision, policies and values align with my core beliefs and values, in scale of 1 to 10? (1 = Strongly Disagree, 10 = Strongly Agree)
 9. write your question here... (optional)
 10. write your question here... (optional)
 ```
@@ -71,7 +79,17 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample Type: Stratified Sampling per department and Random sampling applied as second level.
+Sample Size: Large enough to achieve 95% confidence level, depending on target population size and margin of error allowance.
+Target Population = ALL entry and lower-level employees served in the recent past and currently serving the company.
+Sampling Frame = List of employees accessible or have contact information to reach out.
+Survey Mode: Online Form & in-person 
+Timeline: 2 to 4 weeks depending on sample size and response rate required to achieve needed confidence level.
+Response Rate: Increase response rate by encouraging reward mechanism.
+Weights: Department with less entry/ lower-level employees should be given greater weightage to minimize bias.
+Data Processing: Data quality checks, Respect Privacy and handle data appropriately, storage and processing of survey results in unified way.
+Cleaning/Imputation: Remove duplicates, missing value imputation.
+Sources of Error: Sampling error with higher variance if the strata sample on departments is relatively small. Coverage error during sampling, Non-Response error.
 ```
 
 ## Rubric
@@ -93,9 +111,9 @@ write your answer here
     * Open a private window in your browser. Copy and paste the link to your pull request into the address bar. Make sure you can see your pull request properly. This helps the technical facilitator and learning support staff review your submission easily.
 
 Checklist:
-- [ ] Create a branch called `assignment-2`.
-- [ ] Ensure that the repository is public.
-- [ ] Review [the PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
-- [ ] Verify that the link is accessible in a private browser window.
+- [X] Create a branch called `assignment-2`.
+- [X] Ensure that the repository is public.
+- [X] Review [the PR description guidelines](https://github.com/UofT-DSI/onboarding/blob/main/onboarding_documents/submissions.md#guidelines-for-pull-request-descriptions) and adhere to them.
+- [X] Verify that the link is accessible in a private browser window.
 
 If you encounter any difficulties or have questions, please don't hesitate to reach out to our team via the help channel in Slack. Our Technical Facilitators and Learning Support staff are here to help you navigate any challenges.
